@@ -1,0 +1,13 @@
+{
+  "schema": "tidi-native-site-1",
+  "tl0_directory": "../native_inputs/level0",
+  "pos_directory": "../native_inputs/pvat",
+  "cpf": "../calibration/instrument/TIDI_2002044_2100366_002.CPF",
+  "shp": "../calibration/background/bgModel_2002059_2002115_G1_O5_P0200_S0200_D002_R01.shp",
+  "xtk_config": "xtk.json",
+  "binning_table_ids": [
+    13002,
+    13003
+  ],
+  "input_overrides": {}
+}

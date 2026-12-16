@@ -1,0 +1,15 @@
+.name		template
+.id		99999
+.description	template for binning table files
+.approved
+;-------------------------------------------------------------
+; change history
+; by	date		descriptions
+;
+;-------------------------------------------------------------
+; col	field
+;  1	binWidth
+;  2	gain, 1, 2, 3, or 4
+;  3	dispose "read" or "dispose"
+;
+; 1	2	3

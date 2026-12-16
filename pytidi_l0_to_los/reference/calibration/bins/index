@@ -1,0 +1,38 @@
+#  ID  file_name           	table_name         date       	descriptions
+#----------------------------------------------------------------------------
+   11  singles.btab        	singles             	11-Mar-1999	single pixel binning table for tests
+   14  single4.btab        	single4             	11-Mar-1999	single pixel binning table, highest sensitivity
+  101  default_1.btab      	default_1.btab      	28-Aug-2000	"Science Binning, 200 equal wavelength bins (pixels 303,663), gain level 1"
+  102  default_2.btab      	default_2           	28-Aug-2000	"Science Binning, 200 equal wavelength bins (pixels 303,663), gain level 2"
+  103  default_3.btab      	default_3           	28-Aug-2000	"Science Binning, 200 equal wavelength bins (pixels 303,663), gain level 3"
+  104  default_4.btab      	default_4           	28-Aug-2000	"Science Binning, 200 equal wavelength bins (pixels 303,663), gain level 4"
+  201  laserBins1.btab     	laserBins1          	23-Sep-1999	"CAL: 30 equal wavelength bins, each field. gain level 1"
+  202  laserBins2.btab     	laserBins2          	28-Aug-2000	"CAL: 30 equal wavelength bins, each field. gain level 2"
+  203  laserBins3.btab     	laserBins3          	28-Aug-2000	"CAL: 30 equal wavelength bins, each field. gain level 3"
+  204  laserBins4.btab     	laserBins4          	28-Aug-2000	"CAL: 30 equal wavelength bins, each field. gain level 4"
+ 4600  fwTest.btab         	fwTest              	26-Mar-1999	large high gain bins to slow CCD reads
+10001  EQwave1.btab        	EQwave1             	           	"TEST: 250 equal wavelength bins (pixels 134, 667) gain level 1"
+10002  EQwave2.btab        	EQwave2             	           	"TEST: 250 equal wavelength bins (pixels 134, 667) gain level 2"
+10003  EQwave3.btab        	EQwave3             	           	"TEST: 250 equal wavelength bins (pixels 134, 667) gain level 3"
+10004  EQwave4.btab        	EQwave4             	           	"TEST: 250 equal wavelength bins (pixels 134, 667) gain level 4"
+11001  epetBias1.btab      	epetBias1           	28-May-1999	"EPET: 159 equal area bins, width 1 pixel, gain step 1"
+11002  epetBias2.btab      	epetBias2           	28-May-1999	"EPET: 159 equal area bins, width 1 pixel, gain step 2"
+11003  epetBias3.btab      	epetBias3           	28-May-1999	"EPET: 159 equal area bins, width 1 pixel, gain step 3"
+11004  epetBias4.btab      	epetBias4           	28-May-1999	"EPET: 159 equal area bins, width 1 pixel, gain step 4"
+12001  epetEQwave1.btab    	epetEQwave1         	           	"EPET: 50 equal wavelength bins (pixels 134, 300) gain level 1"
+12002  epetEQwave2.btab    	epetEQwave2         	           	"EPET: 50 equal wavelength bins (pixels 134, 300) gain level 2"
+12003  epetEQwave3.btab    	epetEQwave3         	           	"EPET: 50 equal wavelength bins (pixels 134, 300) gain level 3"
+12004  epetEQwave.btab     	epetEQwave          	           	"EPET: 50 equal wavelength bins (pixels 134, 300) gain level 4"
+12004  epetEQwave4.btab    	epetEQwave4         	           	"EPET: 50 equal wavelength bins (pixels 134, 300) gain level 4"
+13001  highBack1.btab      	highBack1           	12-Feb-2002	"2 column wide bins covering all telescope fields and part of the cal field"
+13002  highBack2.btab      	highBack2           	12-Feb-2002	"2 column wide bins covering all telescope fields and part of the cal field"
+13003  highBack3.btab      	highBack3           	12-Feb-2002	"2 column wide bins covering all telescope fields and part of the cal field"
+13004  highBack4.btab      	highBack4           	12-Feb-2002	"2 column wide bins covering all telescope fields and part of the cal field"
+14001  epet3pixel1.btab    	epet3pixel1         	28-Feb-2002	"EPET: 159 equal area bins, width 3 pixels, gain index 1 - variant of standard cal table"
+14002  epet3pixel2.btab    	epet3pixel2         	28-Feb-2002	"EPET: 159 equal area bins, width 3 pixels, gain index 2 - variant of standard cal table"
+14003  epet3pixel3.btab    	epet3pixel3         	28-Feb-2002	"EPET: 159 equal area bins, width 3 pixels, gain index 3 - variant of standard cal table"
+14004  epet3pixel4.btab    	epet3pixel4         	28-Feb-2002	"EPET: 159 equal area bins, width 3 pixels, gain index 4 - variant of standard cal table"
+99999  000template.btab    	template            	           	template for binning table files
+#
+#
+#                                                               Index Created: 15-Nov-2005:15:26:25 UTC

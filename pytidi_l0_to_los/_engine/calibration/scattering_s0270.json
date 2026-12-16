@@ -1,0 +1,890 @@
+{
+  "source_sha256": "8d5b8fb47b789adbddef6e818c885302e43644e0b81e8aafa5f1a9fec5e31065",
+  "days_per_year": 365.25,
+  "rules": [
+    {
+      "filter": 3,
+      "telescope": 1,
+      "start_day_inclusive": null,
+      "end_day_exclusive": 758,
+      "anchor_day": 758,
+      "intercept": [
+        0.092773,
+        1.0416e-05,
+        0.87616
+      ],
+      "slope": [
+        -0.0017635,
+        1.8438e-06,
+        0.019551
+      ]
+    },
+    {
+      "filter": 3,
+      "telescope": 2,
+      "start_day_inclusive": null,
+      "end_day_exclusive": 758,
+      "anchor_day": 758,
+      "intercept": [
+        0.086498,
+        7.5313e-06,
+        0.87613
+      ],
+      "slope": [
+        0.0063798,
+        -2.3342e-07,
+        0.049619
+      ]
+    },
+    {
+      "filter": 3,
+      "telescope": 3,
+      "start_day_inclusive": null,
+      "end_day_exclusive": 758,
+      "anchor_day": 758,
+      "intercept": [
+        0.091192,
+        7.9486e-06,
+        0.84818
+      ],
+      "slope": [
+        0.0043631,
+        -3.5724e-08,
+        0.022049
+      ]
+    },
+    {
+      "filter": 3,
+      "telescope": 4,
+      "start_day_inclusive": null,
+      "end_day_exclusive": 758,
+      "anchor_day": 758,
+      "intercept": [
+        0.089286,
+        7.9896e-06,
+        0.85725
+      ],
+      "slope": [
+        -0.0039774,
+        -8.7791e-07,
+        0.088464
+      ]
+    },
+    {
+      "filter": 3,
+      "telescope": 1,
+      "start_day_inclusive": 759,
+      "end_day_exclusive": 821,
+      "anchor_day": 0,
+      "intercept": [
+        0.096627,
+        1.6827e-05,
+        0.67719
+      ],
+      "slope": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "filter": 3,
+      "telescope": 2,
+      "start_day_inclusive": 759,
+      "end_day_exclusive": 821,
+      "anchor_day": 0,
+      "intercept": [
+        0.089864,
+        1.3089e-05,
+        0.69886
+      ],
+      "slope": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "filter": 3,
+      "telescope": 3,
+      "start_day_inclusive": 759,
+      "end_day_exclusive": 821,
+      "anchor_day": 0,
+      "intercept": [
+        0.098558,
+        1.2723e-05,
+        0.62208
+      ],
+      "slope": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "filter": 3,
+      "telescope": 4,
+      "start_day_inclusive": 759,
+      "end_day_exclusive": 821,
+      "anchor_day": 0,
+      "intercept": [
+        0.093875,
+        8.9456e-06,
+        0.60651
+      ],
+      "slope": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "filter": 3,
+      "telescope": 1,
+      "start_day_inclusive": 827,
+      "end_day_exclusive": 1247,
+      "anchor_day": 827,
+      "intercept": [
+        0.36707,
+        0.0012837,
+        0.57043
+      ],
+      "slope": [
+        0.046287,
+        0.0023087,
+        -0.050153
+      ]
+    },
+    {
+      "filter": 3,
+      "telescope": 2,
+      "start_day_inclusive": 827,
+      "end_day_exclusive": 1247,
+      "anchor_day": 827,
+      "intercept": [
+        0.28689,
+        0.00033084,
+        0.58542
+      ],
+      "slope": [
+        0.08618,
+        0.0014757,
+        -0.038578
+      ]
+    },
+    {
+      "filter": 3,
+      "telescope": 3,
+      "start_day_inclusive": 827,
+      "end_day_exclusive": 1247,
+      "anchor_day": 827,
+      "intercept": [
+        0.36932,
+        0.0007109,
+        0.59432
+      ],
+      "slope": [
+        0.097675,
+        0.0035384,
+        -0.033112
+      ]
+    },
+    {
+      "filter": 3,
+      "telescope": 4,
+      "start_day_inclusive": 827,
+      "end_day_exclusive": 1247,
+      "anchor_day": 827,
+      "intercept": [
+        0.29873,
+        1e-05,
+        0.57338
+      ],
+      "slope": [
+        0.16377,
+        0.0031836,
+        -0.036248
+      ]
+    },
+    {
+      "filter": 3,
+      "telescope": 1,
+      "start_day_inclusive": 1247,
+      "end_day_exclusive": null,
+      "anchor_day": 1247,
+      "intercept": [
+        0.42043,
+        0.0039448,
+        0.51262
+      ],
+      "slope": [
+        0.006097,
+        5.1885e-05,
+        -0.021809
+      ]
+    },
+    {
+      "filter": 3,
+      "telescope": 2,
+      "start_day_inclusive": 1247,
+      "end_day_exclusive": null,
+      "anchor_day": 1247,
+      "intercept": [
+        0.38622,
+        0.0020318,
+        0.54096
+      ],
+      "slope": [
+        0.0042248,
+        0.00011169,
+        -0.01166
+      ]
+    },
+    {
+      "filter": 3,
+      "telescope": 3,
+      "start_day_inclusive": 1247,
+      "end_day_exclusive": null,
+      "anchor_day": 1247,
+      "intercept": [
+        0.4819,
+        0.0047894,
+        0.55616
+      ],
+      "slope": [
+        0.0072373,
+        0.00035256,
+        -0.012975
+      ]
+    },
+    {
+      "filter": 3,
+      "telescope": 4,
+      "start_day_inclusive": 1247,
+      "end_day_exclusive": null,
+      "anchor_day": 1247,
+      "intercept": [
+        0.4875,
+        0.0035107,
+        0.5316
+      ],
+      "slope": [
+        0.0083577,
+        0.00020658,
+        -0.0088814
+      ]
+    },
+    {
+      "filter": 4,
+      "telescope": 1,
+      "start_day_inclusive": null,
+      "end_day_exclusive": 758,
+      "anchor_day": 758,
+      "intercept": [
+        0.089775,
+        9.4106e-06,
+        0.87838
+      ],
+      "slope": [
+        -0.0036566,
+        -2.0064e-06,
+        0.039191
+      ]
+    },
+    {
+      "filter": 4,
+      "telescope": 2,
+      "start_day_inclusive": null,
+      "end_day_exclusive": 758,
+      "anchor_day": 758,
+      "intercept": [
+        0.083466,
+        7.222e-06,
+        0.86583
+      ],
+      "slope": [
+        -0.0029369,
+        -5.9227e-07,
+        0.015848
+      ]
+    },
+    {
+      "filter": 4,
+      "telescope": 3,
+      "start_day_inclusive": null,
+      "end_day_exclusive": 758,
+      "anchor_day": 758,
+      "intercept": [
+        0.091332,
+        8.0493e-06,
+        0.84475
+      ],
+      "slope": [
+        0.0021827,
+        -4.0772e-07,
+        0.0049461
+      ]
+    },
+    {
+      "filter": 4,
+      "telescope": 4,
+      "start_day_inclusive": null,
+      "end_day_exclusive": 758,
+      "anchor_day": 758,
+      "intercept": [
+        0.087532,
+        6.6795e-06,
+        0.8246
+      ],
+      "slope": [
+        -0.012485,
+        -4.2325e-06,
+        0.012809
+      ]
+    },
+    {
+      "filter": 4,
+      "telescope": 1,
+      "start_day_inclusive": 759,
+      "end_day_exclusive": 821,
+      "anchor_day": 0,
+      "intercept": [
+        0.099011,
+        1.9353e-05,
+        0.67114
+      ],
+      "slope": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "filter": 4,
+      "telescope": 2,
+      "start_day_inclusive": 759,
+      "end_day_exclusive": 821,
+      "anchor_day": 0,
+      "intercept": [
+        0.090049,
+        1.2704e-05,
+        0.68619
+      ],
+      "slope": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "filter": 4,
+      "telescope": 3,
+      "start_day_inclusive": 759,
+      "end_day_exclusive": 821,
+      "anchor_day": 0,
+      "intercept": [
+        0.097033,
+        1.3361e-05,
+        0.63981
+      ],
+      "slope": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "filter": 4,
+      "telescope": 4,
+      "start_day_inclusive": 759,
+      "end_day_exclusive": 821,
+      "anchor_day": 0,
+      "intercept": [
+        0.097528,
+        9.403e-06,
+        0.63151
+      ],
+      "slope": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "filter": 4,
+      "telescope": 1,
+      "start_day_inclusive": 827,
+      "end_day_exclusive": 1247,
+      "anchor_day": 827,
+      "intercept": [
+        0.33441,
+        0.00077673,
+        0.54367
+      ],
+      "slope": [
+        0.081283,
+        0.0033101,
+        -0.040245
+      ]
+    },
+    {
+      "filter": 4,
+      "telescope": 2,
+      "start_day_inclusive": 827,
+      "end_day_exclusive": 1247,
+      "anchor_day": 827,
+      "intercept": [
+        0.29022,
+        0.00039976,
+        0.57666
+      ],
+      "slope": [
+        0.085018,
+        0.0014589,
+        -0.04627
+      ]
+    },
+    {
+      "filter": 4,
+      "telescope": 3,
+      "start_day_inclusive": 827,
+      "end_day_exclusive": 1247,
+      "anchor_day": 827,
+      "intercept": [
+        0.38623,
+        0.00098857,
+        0.60854
+      ],
+      "slope": [
+        0.089686,
+        0.003337,
+        -0.048463
+      ]
+    },
+    {
+      "filter": 4,
+      "telescope": 4,
+      "start_day_inclusive": 827,
+      "end_day_exclusive": 1247,
+      "anchor_day": 827,
+      "intercept": [
+        0.31143,
+        2.8411e-05,
+        0.56793
+      ],
+      "slope": [
+        0.15341,
+        0.0028351,
+        -0.016346
+      ]
+    },
+    {
+      "filter": 4,
+      "telescope": 1,
+      "start_day_inclusive": 1247,
+      "end_day_exclusive": null,
+      "anchor_day": 1247,
+      "intercept": [
+        0.4281,
+        0.004592,
+        0.49728
+      ],
+      "slope": [
+        0.0076991,
+        0.00011827,
+        -0.026321
+      ]
+    },
+    {
+      "filter": 4,
+      "telescope": 2,
+      "start_day_inclusive": 1247,
+      "end_day_exclusive": null,
+      "anchor_day": 1247,
+      "intercept": [
+        0.38822,
+        0.0020813,
+        0.52333
+      ],
+      "slope": [
+        0.0031445,
+        6.1949e-05,
+        -0.012628
+      ]
+    },
+    {
+      "filter": 4,
+      "telescope": 3,
+      "start_day_inclusive": 1247,
+      "end_day_exclusive": null,
+      "anchor_day": 1247,
+      "intercept": [
+        0.4896,
+        0.0048349,
+        0.55268
+      ],
+      "slope": [
+        0.007621,
+        0.00033002,
+        -0.0096306
+      ]
+    },
+    {
+      "filter": 4,
+      "telescope": 4,
+      "start_day_inclusive": 1247,
+      "end_day_exclusive": null,
+      "anchor_day": 1247,
+      "intercept": [
+        0.48825,
+        0.0032963,
+        0.54909
+      ],
+      "slope": [
+        0.03127,
+        0.0010273,
+        -0.0055237
+      ]
+    },
+    {
+      "filter": 5,
+      "telescope": 1,
+      "start_day_inclusive": 1247,
+      "end_day_exclusive": null,
+      "anchor_day": 1247,
+      "intercept": [
+        0.38673,
+        0.0065448,
+        0.73964
+      ],
+      "slope": [
+        0.0010416,
+        0.00034024,
+        0.001405
+      ]
+    },
+    {
+      "filter": 5,
+      "telescope": 2,
+      "start_day_inclusive": 1247,
+      "end_day_exclusive": null,
+      "anchor_day": 1247,
+      "intercept": [
+        0.40399,
+        0.0051162,
+        0.68549
+      ],
+      "slope": [
+        0.0016588,
+        0.00044752,
+        -0.011502
+      ]
+    },
+    {
+      "filter": 5,
+      "telescope": 3,
+      "start_day_inclusive": 1247,
+      "end_day_exclusive": null,
+      "anchor_day": 1247,
+      "intercept": [
+        0.46627,
+        0.0082234,
+        0.60326
+      ],
+      "slope": [
+        0.006871,
+        0.00029543,
+        -0.01759
+      ]
+    },
+    {
+      "filter": 5,
+      "telescope": 4,
+      "start_day_inclusive": 1247,
+      "end_day_exclusive": null,
+      "anchor_day": 1247,
+      "intercept": [
+        0.40887,
+        0.0022085,
+        0.57701
+      ],
+      "slope": [
+        0.0316,
+        0.0026799,
+        -0.011349
+      ]
+    },
+    {
+      "filter": 6,
+      "telescope": 1,
+      "start_day_inclusive": null,
+      "end_day_exclusive": 758,
+      "anchor_day": 758,
+      "intercept": [
+        0.092092,
+        9.6276e-06,
+        0.94664
+      ],
+      "slope": [
+        0.0022637,
+        4.9207e-07,
+        0.02068
+      ]
+    },
+    {
+      "filter": 6,
+      "telescope": 2,
+      "start_day_inclusive": null,
+      "end_day_exclusive": 758,
+      "anchor_day": 758,
+      "intercept": [
+        0.087083,
+        7.8742e-06,
+        0.92989
+      ],
+      "slope": [
+        -0.001875,
+        4.081e-07,
+        0.013722
+      ]
+    },
+    {
+      "filter": 6,
+      "telescope": 3,
+      "start_day_inclusive": null,
+      "end_day_exclusive": 758,
+      "anchor_day": 758,
+      "intercept": [
+        0.089256,
+        5.0664e-06,
+        0.91585
+      ],
+      "slope": [
+        0.014039,
+        4.3355e-07,
+        0.039859
+      ]
+    },
+    {
+      "filter": 6,
+      "telescope": 4,
+      "start_day_inclusive": null,
+      "end_day_exclusive": 758,
+      "anchor_day": 758,
+      "intercept": [
+        0.07576,
+        2.7818e-06,
+        0.82681
+      ],
+      "slope": [
+        -0.001757,
+        -1.7946e-06,
+        -0.030324
+      ]
+    },
+    {
+      "filter": 6,
+      "telescope": 1,
+      "start_day_inclusive": 759,
+      "end_day_exclusive": 821,
+      "anchor_day": 0,
+      "intercept": [
+        0.090749,
+        1.7255e-05,
+        0.86414
+      ],
+      "slope": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "filter": 6,
+      "telescope": 2,
+      "start_day_inclusive": 759,
+      "end_day_exclusive": 821,
+      "anchor_day": 0,
+      "intercept": [
+        0.083886,
+        1.2085e-05,
+        0.84094
+      ],
+      "slope": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "filter": 6,
+      "telescope": 3,
+      "start_day_inclusive": 759,
+      "end_day_exclusive": 821,
+      "anchor_day": 0,
+      "intercept": [
+        0.084801,
+        1.3338e-05,
+        0.8184
+      ],
+      "slope": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "filter": 6,
+      "telescope": 4,
+      "start_day_inclusive": 759,
+      "end_day_exclusive": 821,
+      "anchor_day": 0,
+      "intercept": [
+        0.080659,
+        1.1177e-05,
+        0.78741
+      ],
+      "slope": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "filter": 6,
+      "telescope": 1,
+      "start_day_inclusive": 827,
+      "end_day_exclusive": 1247,
+      "anchor_day": 827,
+      "intercept": [
+        0.36508,
+        0.0018735,
+        0.78558
+      ],
+      "slope": [
+        0.036976,
+        0.0051744,
+        -0.001121
+      ]
+    },
+    {
+      "filter": 6,
+      "telescope": 2,
+      "start_day_inclusive": 827,
+      "end_day_exclusive": 1247,
+      "anchor_day": 827,
+      "intercept": [
+        0.31134,
+        0.00066793,
+        0.75439
+      ],
+      "slope": [
+        0.07315,
+        0.0032082,
+        -0.039911
+      ]
+    },
+    {
+      "filter": 6,
+      "telescope": 3,
+      "start_day_inclusive": 827,
+      "end_day_exclusive": 1247,
+      "anchor_day": 827,
+      "intercept": [
+        0.29608,
+        0.00054393,
+        0.72126
+      ],
+      "slope": [
+        0.070559,
+        0.0023731,
+        -0.071461
+      ]
+    },
+    {
+      "filter": 6,
+      "telescope": 4,
+      "start_day_inclusive": 827,
+      "end_day_exclusive": 1247,
+      "anchor_day": 827,
+      "intercept": [
+        0.26573,
+        0.0001743,
+        0.67502
+      ],
+      "slope": [
+        0.11083,
+        0.0026498,
+        -0.034393
+      ]
+    },
+    {
+      "filter": 6,
+      "telescope": 1,
+      "start_day_inclusive": 1247,
+      "end_day_exclusive": null,
+      "anchor_day": 1247,
+      "intercept": [
+        0.40769,
+        0.0078377,
+        0.78429
+      ],
+      "slope": [
+        0.0027212,
+        0.00056032,
+        -0.022496
+      ]
+    },
+    {
+      "filter": 6,
+      "telescope": 2,
+      "start_day_inclusive": 1247,
+      "end_day_exclusive": null,
+      "anchor_day": 1247,
+      "intercept": [
+        0.39566,
+        0.0043659,
+        0.70839
+      ],
+      "slope": [
+        0.005398,
+        0.00050442,
+        -0.017785
+      ]
+    },
+    {
+      "filter": 6,
+      "telescope": 3,
+      "start_day_inclusive": 1247,
+      "end_day_exclusive": null,
+      "anchor_day": 1247,
+      "intercept": [
+        0.37741,
+        0.0032792,
+        0.63889
+      ],
+      "slope": [
+        0.0050949,
+        0.00030115,
+        -0.017241
+      ]
+    },
+    {
+      "filter": 6,
+      "telescope": 4,
+      "start_day_inclusive": 1247,
+      "end_day_exclusive": null,
+      "anchor_day": 1247,
+      "intercept": [
+        0.39347,
+        0.0032286,
+        0.63538
+      ],
+      "slope": [
+        0.013663,
+        0.001534,
+        -0.0028563
+      ]
+    }
+  ]
+}

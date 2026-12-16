@@ -1,0 +1,15 @@
+{
+  "source_policy": "modpstat_all_20140113_all_day",
+  "files_sha256": {
+    "tidi_idl_code_archive/updatelos/modpstat_all.pro": "84f98eb9757733c009e910b92e7118aa7821d7af6cf359291b5f7fedf3974c33",
+    "tidi_idl_code_archive/updatelos/run_all": "d6de94eb3d9484732e9e4b30dda31bfb370d462d5435805f6c2b441a0aaff459",
+    "tidi_idl_code_archive/updatelos/create_avgf2.pro": "f9591e297a5e1de934b074413ba781885abaccbaca177f0e83c73a102569c880",
+    "tidi_idl_code_archive/crosstalk/regression.pro": "0c779d4cde1a26fd0695f793f4b8327b2b5ff38132f975be8fdf7c60d76b9899"
+  },
+  "decision": "Current run_all invokes modpstat_all with caller-selected version; the source removes unused archived S0704 day/night fits and explicitly fixes 1/2-sample branches. Preserved all-day selection and REGRESSION arithmetic are implemented; supplied product version alone does not identify the deployed executable.",
+  "idl_runtime_executed": false,
+  "primary_semantics_references": [
+    "https://www.nv5geospatialsoftware.com/docs/MEDIAN.html",
+    "https://www.nv5geospatialsoftware.com/docs/TOTAL.html"
+  ]
+}

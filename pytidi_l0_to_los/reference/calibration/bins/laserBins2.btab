@@ -1,0 +1,184 @@
+.name        laserBins2
+.id          202
+.description "CAL: 30 equal wavelength bins, each field. gain level 2"
+.approved    28-Aug-2000
+;.ccd_h_dump_2  181
+;
+; created by eqWaveBT
+; region 0
+;    initial pixel:   153
+;    final pixel:     315
+;    number of bins:   30
+; region 1
+;    initial pixel:   325
+;    final pixel:     435
+;    number of bins:   30
+; region 2
+;    initial pixel:   444
+;    final pixel:     530
+;    number of bins:   30
+; region 3
+;    initial pixel:   539
+;    final pixel:     613
+;    number of bins:   30
+; region 4
+;    initial pixel:   623
+;    final pixel:     687
+;    number of bins:   30
+; 
+; creation time: 26-Aug-1999 14:57:16
+;
+  2 2 read    ; region: 4 - invariant: 2794.666667
+  2 2 read
+  2 2 read
+  2 2 read
+  2 2 read
+  2 2 read
+  2 2 read
+  2 2 read
+  3 2 read
+  2 2 read
+  2 2 read
+  2 2 read
+  2 2 read
+  2 2 read
+  2 2 read
+  2 2 read
+  2 2 read
+  3 2 read
+  2 2 read
+  2 2 read
+  2 2 read
+  2 2 read
+  2 2 read
+  3 2 read
+  2 2 read
+  2 2 read
+  2 2 read
+  3 2 read
+  2 2 read
+  3 2 read    ; pixel Sum: 65
+  9 2 discard ; inter-field gap
+  2 2 read    ; region: 3 - invariant: 2841.600000
+  3 2 read
+  2 2 read
+  2 2 read
+  3 2 read
+  2 2 read
+  2 2 read
+  3 2 read
+  2 2 read
+  3 2 read
+  2 2 read
+  2 2 read
+  3 2 read
+  2 2 read
+  3 2 read
+  2 2 read
+  3 2 read
+  2 2 read
+  3 2 read
+  2 2 read
+  3 2 read
+  2 2 read
+  3 2 read
+  2 2 read
+  3 2 read
+  3 2 read
+  2 2 read
+  3 2 read
+  2 2 read
+  4 2 read    ; pixel Sum: 75
+  8 2 discard ; inter-field gap
+  3 2 read    ; region: 2 - invariant: 2792.133333
+  2 2 read
+  3 2 read
+  3 2 read
+  2 2 read
+  3 2 read
+  3 2 read
+  3 2 read
+  2 2 read
+  3 2 read
+  3 2 read
+  3 2 read
+  2 2 read
+  3 2 read
+  3 2 read
+  3 2 read
+  3 2 read
+  3 2 read
+  3 2 read
+  3 2 read
+  3 2 read
+  3 2 read
+  3 2 read
+  3 2 read
+  3 2 read
+  3 2 read
+  3 2 read
+  3 2 read
+  3 2 read
+  4 2 read    ; pixel Sum: 87
+  8 2 discard ; inter-field gap
+  3 2 read    ; region: 1 - invariant: 2786.666667
+  3 2 read
+  4 2 read
+  3 2 read
+  3 2 read
+  4 2 read
+  3 2 read
+  3 2 read
+  4 2 read
+  3 2 read
+  4 2 read
+  3 2 read
+  4 2 read
+  3 2 read
+  4 2 read
+  4 2 read
+  3 2 read
+  4 2 read
+  4 2 read
+  4 2 read
+  3 2 read
+  4 2 read
+  4 2 read
+  4 2 read
+  4 2 read
+  4 2 read
+  4 2 read
+  5 2 read
+  4 2 read
+  5 2 read    ; pixel Sum: 111
+  9 2 discard ; inter-field gap
+  4 2 read    ; region: 0 - invariant: 2527.200000
+  4 2 read
+  4 2 read
+  4 2 read
+  5 2 read
+  4 2 read
+  4 2 read
+  5 2 read
+  4 2 read
+  5 2 read
+  5 2 read
+  5 2 read
+  4 2 read
+  5 2 read
+  5 2 read
+  6 2 read
+  5 2 read
+  5 2 read
+  6 2 read
+  5 2 read
+  6 2 read
+  6 2 read
+  6 2 read
+  7 2 read
+  6 2 read
+  7 2 read
+  7 2 read
+  7 2 read
+  8 2 read
+  9 2 read    ; pixel Sum: 163
