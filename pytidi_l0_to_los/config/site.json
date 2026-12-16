@@ -1,0 +1,8 @@
+{
+  "schema": "tidi-incremental-site-1",
+  "native_site": "native_site.json",
+  "bin_index": "../calibration/bins/index",
+  "seed_history": "../calibration/white/smooth_wft_FWC12.cdf",
+  "iers_b": "../astronomy/eopc04.1962-now",
+  "leap_seconds": "../astronomy/Leap_Second.dat"
+}

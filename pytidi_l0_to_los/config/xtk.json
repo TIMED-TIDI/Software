@@ -1,0 +1,9 @@
+{
+  "schema": "tidi-xtk-generator-1",
+  "profile_directory": "../calibration/profiles",
+  "trend_file": "../calibration/white/smooth_wft_FWC12.cdf",
+  "date_policy": "gregorian",
+  "coverage_policy": {
+    "mode": "source_nearest"
+  }
+}

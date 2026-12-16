@@ -1,0 +1,2355 @@
+{
+  "schema_version": "tidi-python-official-los-contract-1",
+  "reference": "S0704 D011 R02 final LOS schema; no observation values retained",
+  "dimensions": {
+    "nb": 10,
+    "nfov": 5,
+    "nbins": 75,
+    "nlos": null,
+    "date_len": 7,
+    "eci_len": 3,
+    "shorts_per_spectrum": 5,
+    "onechar": 1,
+    "nrecs_size": null,
+    "spec405_dim": 52,
+    "spec045_dim": 63,
+    "spec135_dim": 48,
+    "spec225_dim": 41,
+    "spec315_dim": 51
+  },
+  "dimension_rules": {
+    "nlos": "unlimited observation dimension",
+    "nrecs_size": "positive fixed length, one row per native packet represented; never reference-file length"
+  },
+  "variables": {
+    "bin_table_id": {
+      "typecode": "i",
+      "dimensions": [
+        "nb"
+      ],
+      "attributes": {
+        "long_name": "binning table id",
+        "units": "unitless",
+        "valid_min": 0,
+        "missing_value": -99
+      },
+      "attribute_types": {
+        "long_name": "char",
+        "units": "char",
+        "valid_min": "int32",
+        "missing_value": "int32"
+      }
+    },
+    "initial_pixel": {
+      "typecode": "i",
+      "dimensions": [
+        "nb",
+        "nbins",
+        "nfov"
+      ],
+      "attributes": {
+        "long_name": "first pixel contained in the wavelength bin (numbered from apex)",
+        "units": "pixel",
+        "valid_min": 0,
+        "missing_value": -99
+      },
+      "attribute_types": {
+        "long_name": "char",
+        "units": "char",
+        "valid_min": "int32",
+        "missing_value": "int32"
+      }
+    },
+    "final_pixel": {
+      "typecode": "i",
+      "dimensions": [
+        "nb",
+        "nbins",
+        "nfov"
+      ],
+      "attributes": {
+        "long_name": "last pixel contained in the wavelength bin (numbered from apex)",
+        "units": "pixel",
+        "valid_min": 0,
+        "missing_value": -99
+      },
+      "attribute_types": {
+        "long_name": "char",
+        "units": "char",
+        "valid_min": "int32",
+        "missing_value": "int32"
+      }
+    },
+    "gain_values": {
+      "typecode": "i",
+      "dimensions": [
+        "nb",
+        "nbins",
+        "nfov"
+      ],
+      "attributes": {
+        "long_name": "gain of bin",
+        "units": "e- / count",
+        "valid_min": 5,
+        "valid_max": 160,
+        "missing_value": -99
+      },
+      "attribute_types": {
+        "long_name": "char",
+        "units": "char",
+        "valid_min": "int32",
+        "valid_max": "int32",
+        "missing_value": "int32"
+      }
+    },
+    "field_size": {
+      "typecode": "i",
+      "dimensions": [
+        "nb",
+        "nfov"
+      ],
+      "attributes": {
+        "long_name": "the number of wavelength bins in each field",
+        "units": "unitless",
+        "valid_min": 0,
+        "valid_max": 256,
+        "missing_value": -1
+      },
+      "attribute_types": {
+        "long_name": "char",
+        "units": "char",
+        "valid_min": "int32",
+        "valid_max": "int32",
+        "missing_value": "int32"
+      }
+    },
+    "time": {
+      "typecode": "i",
+      "dimensions": [
+        "nlos"
+      ],
+      "attributes": {
+        "long_name": "time since GPS epoch of the measurement",
+        "units": "seconds",
+        "valid_min": 0,
+        "missing_value": -1
+      },
+      "attribute_types": {
+        "long_name": "char",
+        "units": "char",
+        "valid_min": "int32",
+        "missing_value": "int32"
+      }
+    },
+    "ms_time": {
+      "typecode": "h",
+      "dimensions": [
+        "nlos"
+      ],
+      "attributes": {
+        "long_name": "time of sample in current second",
+        "units": "milliseconds",
+        "valid_min": 0,
+        "valid_max": 1000,
+        "missing_value": -1
+      },
+      "attribute_types": {
+        "long_name": "char",
+        "units": "char",
+        "valid_min": "int16",
+        "valid_max": "int16",
+        "missing_value": "int16"
+      }
+    },
+    "ut_date": {
+      "typecode": "c",
+      "dimensions": [
+        "nlos",
+        "date_len"
+      ],
+      "attributes": {
+        "long_name": "date of measurement",
+        "units": "yyyydoy",
+        "valid_min": "1999001",
+        "valid_max": "2999366",
+        "missing_value": "1999000"
+      },
+      "attribute_types": {
+        "long_name": "char",
+        "units": "char",
+        "valid_min": "char",
+        "valid_max": "char",
+        "missing_value": "char"
+      }
+    },
+    "ut_time": {
+      "typecode": "i",
+      "dimensions": [
+        "nlos"
+      ],
+      "attributes": {
+        "long_name": "universal time of measurement",
+        "units": "milliseconds since midnight",
+        "valid_min": 0,
+        "valid_max": 86400000,
+        "missing_value": -1
+      },
+      "attribute_types": {
+        "long_name": "char",
+        "units": "char",
+        "valid_min": "int32",
+        "valid_max": "int32",
+        "missing_value": "int32"
+      }
+    },
+    "rec_index": {
+      "typecode": "i",
+      "dimensions": [
+        "nlos"
+      ],
+      "attributes": {
+        "long_name": "record number of current record in file",
+        "units": "unitless",
+        "valid_min": 1,
+        "missing_value": 0
+      },
+      "attribute_types": {
+        "long_name": "char",
+        "units": "char",
+        "valid_min": "int32",
+        "missing_value": "int32"
+      }
+    },
+    "tp_lat": {
+      "typecode": "f",
+      "dimensions": [
+        "nlos"
+      ],
+      "attributes": {
+        "long_name": "tangent point latitude",
+        "units": "deg",
+        "valid_min": -90.0,
+        "valid_max": 90.0,
+        "missing_value": -99.0
+      },
+      "attribute_types": {
+        "long_name": "char",
+        "units": "char",
+        "valid_min": "float32",
+        "valid_max": "float32",
+        "missing_value": "float32"
+      }
+    },
+    "tp_lon": {
+      "typecode": "f",
+      "dimensions": [
+        "nlos"
+      ],
+      "attributes": {
+        "long_name": "tangent point longitude",
+        "units": "deg",
+        "valid_min": 0.0,
+        "valid_max": 360.0,
+        "missing_value": -99.0
+      },
+      "attribute_types": {
+        "long_name": "char",
+        "units": "char",
+        "valid_min": "float32",
+        "valid_max": "float32",
+        "missing_value": "float32"
+      }
+    },
+    "tp_alt": {
+      "typecode": "f",
+      "dimensions": [
+        "nlos"
+      ],
+      "attributes": {
+        "long_name": "tangent point altitude",
+        "units": "km",
+        "valid_min": 0.0,
+        "valid_max": 10000.0,
+        "missing_value": -99.0
+      },
+      "attribute_types": {
+        "long_name": "char",
+        "units": "char",
+        "valid_min": "float32",
+        "valid_max": "float32",
+        "missing_value": "float32"
+      }
+    },
+    "tp_lst": {
+      "typecode": "f",
+      "dimensions": [
+        "nlos"
+      ],
+      "attributes": {
+        "long_name": "tangent point local solar time",
+        "units": "hrs",
+        "valid_min": 0.0,
+        "valid_max": 24.0,
+        "missing_value": -99.0
+      },
+      "attribute_types": {
+        "long_name": "char",
+        "units": "char",
+        "valid_min": "float32",
+        "valid_max": "float32",
+        "missing_value": "float32"
+      }
+    },
+    "tp_sza": {
+      "typecode": "f",
+      "dimensions": [
+        "nlos"
+      ],
+      "attributes": {
+        "long_name": "tangent point solar zenith angle",
+        "units": "deg",
+        "valid_min": 0.0,
+        "valid_max": 180.0,
+        "missing_value": -99.0
+      },
+      "attribute_types": {
+        "long_name": "char",
+        "units": "char",
+        "valid_min": "float32",
+        "valid_max": "float32",
+        "missing_value": "float32"
+      }
+    },
+    "tp_sscat": {
+      "typecode": "f",
+      "dimensions": [
+        "nlos"
+      ],
+      "attributes": {
+        "long_name": "tangent point solar scattering angle",
+        "units": "deg",
+        "valid_min": 0.0,
+        "valid_max": 180.0,
+        "missing_value": -99.0
+      },
+      "attribute_types": {
+        "long_name": "char",
+        "units": "char",
+        "valid_min": "float32",
+        "valid_max": "float32",
+        "missing_value": "float32"
+      }
+    },
+    "tp_lza": {
+      "typecode": "f",
+      "dimensions": [
+        "nlos"
+      ],
+      "attributes": {
+        "long_name": "tangent point lunar zenith angle",
+        "units": "deg",
+        "valid_min": 0.0,
+        "valid_max": 180.0,
+        "missing_value": -99.0
+      },
+      "attribute_types": {
+        "long_name": "char",
+        "units": "char",
+        "valid_min": "float32",
+        "valid_max": "float32",
+        "missing_value": "float32"
+      }
+    },
+    "tp_lscat": {
+      "typecode": "f",
+      "dimensions": [
+        "nlos"
+      ],
+      "attributes": {
+        "long_name": "tangent point lunar scattering angle",
+        "units": "deg",
+        "valid_min": 0.0,
+        "valid_max": 180.0,
+        "missing_value": -99.0
+      },
+      "attribute_types": {
+        "long_name": "char",
+        "units": "char",
+        "valid_min": "float32",
+        "valid_max": "float32",
+        "missing_value": "float32"
+      }
+    },
+    "tp_mlat": {
+      "typecode": "f",
+      "dimensions": [
+        "nlos"
+      ],
+      "attributes": {
+        "long_name": "tangent point magnetic latitude",
+        "units": "deg",
+        "valid_min": -90.0,
+        "valid_max": 90.0,
+        "missing_value": -99.0
+      },
+      "attribute_types": {
+        "long_name": "char",
+        "units": "char",
+        "valid_min": "float32",
+        "valid_max": "float32",
+        "missing_value": "float32"
+      }
+    },
+    "tp_mlon": {
+      "typecode": "f",
+      "dimensions": [
+        "nlos"
+      ],
+      "attributes": {
+        "long_name": "tangent point magnetic longitude",
+        "units": "deg",
+        "valid_min": 0.0,
+        "valid_max": 360.0,
+        "missing_value": -99.0
+      },
+      "attribute_types": {
+        "long_name": "char",
+        "units": "char",
+        "valid_min": "float32",
+        "valid_max": "float32",
+        "missing_value": "float32"
+      }
+    },
+    "tp_track": {
+      "typecode": "f",
+      "dimensions": [
+        "nlos"
+      ],
+      "attributes": {
+        "long_name": "tangent point track angle",
+        "units": "deg",
+        "valid_min": 0.0,
+        "missing_value": -99.0
+      },
+      "attribute_types": {
+        "long_name": "char",
+        "units": "char",
+        "valid_min": "float32",
+        "missing_value": "float32"
+      }
+    },
+    "tp_eci": {
+      "typecode": "f",
+      "dimensions": [
+        "nlos",
+        "eci_len"
+      ],
+      "attributes": {
+        "long_name": "tangent point eci position",
+        "units": "km",
+        "valid_min": -10000.0,
+        "valid_max": 10000.0,
+        "missing_value": -99999.0
+      },
+      "attribute_types": {
+        "long_name": "char",
+        "units": "char",
+        "valid_min": "float32",
+        "valid_max": "float32",
+        "missing_value": "float32"
+      }
+    },
+    "sc_eci_pos": {
+      "typecode": "f",
+      "dimensions": [
+        "nlos",
+        "eci_len"
+      ],
+      "attributes": {
+        "long_name": "spacecraft eci position",
+        "units": "km",
+        "valid_min": -10000.0,
+        "valid_max": 10000.0,
+        "missing_value": -99999.0
+      },
+      "attribute_types": {
+        "long_name": "char",
+        "units": "char",
+        "valid_min": "float32",
+        "valid_max": "float32",
+        "missing_value": "float32"
+      }
+    },
+    "sc_eci_vel": {
+      "typecode": "f",
+      "dimensions": [
+        "nlos",
+        "eci_len"
+      ],
+      "attributes": {
+        "long_name": "spacecraft eci velocity",
+        "units": "km/s",
+        "valid_min": -20.0,
+        "valid_max": 20.0,
+        "missing_value": -99.0
+      },
+      "attribute_types": {
+        "long_name": "char",
+        "units": "char",
+        "valid_min": "float32",
+        "valid_max": "float32",
+        "missing_value": "float32"
+      }
+    },
+    "sc_vlos": {
+      "typecode": "f",
+      "dimensions": [
+        "nlos"
+      ],
+      "attributes": {
+        "long_name": "the line of sight spacecraft velocity",
+        "units": "m/s",
+        "valid_min": -7500.0,
+        "valid_max": 7500.0,
+        "missing_value": -99999.0
+      },
+      "attribute_types": {
+        "long_name": "char",
+        "units": "char",
+        "valid_min": "float32",
+        "valid_max": "float32",
+        "missing_value": "float32"
+      }
+    },
+    "var_sc_vlos": {
+      "typecode": "f",
+      "dimensions": [
+        "nlos"
+      ],
+      "attributes": {
+        "long_name": "variance of the spacecraft velocity line of sight component due to attitude uncertainties",
+        "units": "(m/s)**2",
+        "valid_min": 0.0,
+        "valid_max": 10000.0,
+        "missing_value": -99.0
+      },
+      "attribute_types": {
+        "long_name": "char",
+        "units": "char",
+        "valid_min": "float32",
+        "valid_max": "float32",
+        "missing_value": "float32"
+      }
+    },
+    "sc_lat": {
+      "typecode": "f",
+      "dimensions": [
+        "nlos"
+      ],
+      "attributes": {
+        "long_name": "spacecraft latitude",
+        "units": "deg",
+        "valid_min": -90.0,
+        "valid_max": 90.0,
+        "missing_value": -99.0
+      },
+      "attribute_types": {
+        "long_name": "char",
+        "units": "char",
+        "valid_min": "float32",
+        "valid_max": "float32",
+        "missing_value": "float32"
+      }
+    },
+    "sc_lon": {
+      "typecode": "f",
+      "dimensions": [
+        "nlos"
+      ],
+      "attributes": {
+        "long_name": "spacecraft longitude",
+        "units": "deg",
+        "valid_min": 0.0,
+        "valid_max": 360.0,
+        "missing_value": -99.0
+      },
+      "attribute_types": {
+        "long_name": "char",
+        "units": "char",
+        "valid_min": "float32",
+        "valid_max": "float32",
+        "missing_value": "float32"
+      }
+    },
+    "sc_alt": {
+      "typecode": "f",
+      "dimensions": [
+        "nlos"
+      ],
+      "attributes": {
+        "long_name": "spacecraft altitude",
+        "units": "km",
+        "valid_min": 0.0,
+        "valid_max": 10000.0,
+        "missing_value": -99.0
+      },
+      "attribute_types": {
+        "long_name": "char",
+        "units": "char",
+        "valid_min": "float32",
+        "valid_max": "float32",
+        "missing_value": "float32"
+      }
+    },
+    "sc_lst": {
+      "typecode": "f",
+      "dimensions": [
+        "nlos"
+      ],
+      "attributes": {
+        "long_name": "spacecraft local solar time",
+        "units": "hrs",
+        "valid_min": 0.0,
+        "valid_max": 24.0,
+        "missing_value": -99.0
+      },
+      "attribute_types": {
+        "long_name": "char",
+        "units": "char",
+        "valid_min": "float32",
+        "valid_max": "float32",
+        "missing_value": "float32"
+      }
+    },
+    "sc_sza": {
+      "typecode": "f",
+      "dimensions": [
+        "nlos"
+      ],
+      "attributes": {
+        "long_name": "spacecraft solar zenith angle",
+        "units": "deg",
+        "valid_min": 0.0,
+        "valid_max": 180.0,
+        "missing_value": -99.0
+      },
+      "attribute_types": {
+        "long_name": "char",
+        "units": "char",
+        "valid_min": "float32",
+        "valid_max": "float32",
+        "missing_value": "float32"
+      }
+    },
+    "sc_lza": {
+      "typecode": "f",
+      "dimensions": [
+        "nlos"
+      ],
+      "attributes": {
+        "long_name": "spacecraft lunar senith angle",
+        "units": "deg",
+        "valid_min": 0.0,
+        "valid_max": 180.0,
+        "missing_value": -99.0
+      },
+      "attribute_types": {
+        "long_name": "char",
+        "units": "char",
+        "valid_min": "float32",
+        "valid_max": "float32",
+        "missing_value": "float32"
+      }
+    },
+    "sc_mlat": {
+      "typecode": "f",
+      "dimensions": [
+        "nlos"
+      ],
+      "attributes": {
+        "long_name": "spacecraft magnetic latitude",
+        "units": "deg",
+        "valid_min": -90.0,
+        "valid_max": 90.0,
+        "missing_value": -99.0
+      },
+      "attribute_types": {
+        "long_name": "char",
+        "units": "char",
+        "valid_min": "float32",
+        "valid_max": "float32",
+        "missing_value": "float32"
+      }
+    },
+    "sc_mlon": {
+      "typecode": "f",
+      "dimensions": [
+        "nlos"
+      ],
+      "attributes": {
+        "long_name": "spacecraft magnetic longitude",
+        "units": "deg",
+        "valid_min": 0.0,
+        "valid_max": 360.0,
+        "missing_value": -99.0
+      },
+      "attribute_types": {
+        "long_name": "char",
+        "units": "char",
+        "valid_min": "float32",
+        "valid_max": "float32",
+        "missing_value": "float32"
+      }
+    },
+    "sc_track": {
+      "typecode": "f",
+      "dimensions": [
+        "nlos"
+      ],
+      "attributes": {
+        "long_name": "spacecraft track angle",
+        "units": "deg",
+        "valid_min": 0.0,
+        "missing_value": -99.0
+      },
+      "attribute_types": {
+        "long_name": "char",
+        "units": "char",
+        "valid_min": "float32",
+        "missing_value": "float32"
+      }
+    },
+    "table_id": {
+      "typecode": "i",
+      "dimensions": [
+        "nlos"
+      ],
+      "attributes": {
+        "long_name": "ident of the current scan table",
+        "units": "unitless",
+        "valid_min": 0,
+        "valid_max": 65535,
+        "missing_value": -99
+      },
+      "attribute_types": {
+        "long_name": "char",
+        "units": "char",
+        "valid_min": "int32",
+        "valid_max": "int32",
+        "missing_value": "int32"
+      }
+    },
+    "table_index": {
+      "typecode": "i",
+      "dimensions": [
+        "nlos"
+      ],
+      "attributes": {
+        "long_name": "current scan table step index",
+        "units": "unitless",
+        "valid_min": 0,
+        "valid_max": 65535,
+        "missing_value": -99
+      },
+      "attribute_types": {
+        "long_name": "char",
+        "units": "char",
+        "valid_min": "int32",
+        "valid_max": "int32",
+        "missing_value": "int32"
+      }
+    },
+    "binning_id": {
+      "typecode": "h",
+      "dimensions": [
+        "nlos"
+      ],
+      "attributes": {
+        "long_name": "binning table id, index into array",
+        "units": "unitless",
+        "valid_min": 1,
+        "valid_max": 10,
+        "missing_value": -99
+      },
+      "attribute_types": {
+        "long_name": "char",
+        "units": "char",
+        "valid_min": "int16",
+        "valid_max": "int16",
+        "missing_value": "int16"
+      }
+    },
+    "tel_id": {
+      "typecode": "h",
+      "dimensions": [
+        "nlos"
+      ],
+      "attributes": {
+        "long_name": "telescope azimuth, cal(405), 1(45), 2(135), 3(225), 4(315)",
+        "units": "deg; only valid values are: 405,45,135,225,315",
+        "valid_min": 45,
+        "valid_max": 405,
+        "missing_value": -99
+      },
+      "attribute_types": {
+        "long_name": "char",
+        "units": "char",
+        "valid_min": "int16",
+        "valid_max": "int16",
+        "missing_value": "int16"
+      }
+    },
+    "int_period": {
+      "typecode": "f",
+      "dimensions": [
+        "nlos"
+      ],
+      "attributes": {
+        "long_name": "integration period",
+        "units": "s",
+        "valid_min": 0.0,
+        "valid_max": 40.95000076293945,
+        "missing_value": -99.0
+      },
+      "attribute_types": {
+        "long_name": "char",
+        "units": "char",
+        "valid_min": "float32",
+        "valid_max": "float32",
+        "missing_value": "float32"
+      }
+    },
+    "elevation": {
+      "typecode": "f",
+      "dimensions": [
+        "nlos"
+      ],
+      "attributes": {
+        "long_name": "telescope elevation",
+        "units": "deg",
+        "valid_min": 10.0,
+        "valid_max": 31.0,
+        "missing_value": -99.0
+      },
+      "attribute_types": {
+        "long_name": "char",
+        "units": "char",
+        "valid_min": "float32",
+        "valid_max": "float32",
+        "missing_value": "float32"
+      }
+    },
+    "fw1_position": {
+      "typecode": "b",
+      "dimensions": [
+        "nlos"
+      ],
+      "attributes": {
+        "long_name": "filter wheel 1 position",
+        "units": "1-8",
+        "valid_min": 1,
+        "valid_max": 8,
+        "missing_value": -1
+      },
+      "attribute_types": {
+        "long_name": "char",
+        "units": "char",
+        "valid_min": "int32",
+        "valid_max": "int32",
+        "missing_value": "int32"
+      }
+    },
+    "fw2_position": {
+      "typecode": "b",
+      "dimensions": [
+        "nlos"
+      ],
+      "attributes": {
+        "long_name": "filter wheel 2 position",
+        "units": "1-8",
+        "valid_min": 1,
+        "valid_max": 8,
+        "missing_value": -1
+      },
+      "attribute_types": {
+        "long_name": "char",
+        "units": "char",
+        "valid_min": "int32",
+        "valid_max": "int32",
+        "missing_value": "int32"
+      }
+    },
+    "fw_config": {
+      "typecode": "i",
+      "dimensions": [
+        "nlos"
+      ],
+      "attributes": {
+        "long_name": "filter wheel configuration, -1 = err",
+        "units": "1-15",
+        "valid_min": 1,
+        "valid_max": 15,
+        "missing_value": -1
+      },
+      "attribute_types": {
+        "long_name": "char",
+        "units": "char",
+        "valid_min": "int32",
+        "valid_max": "int32",
+        "missing_value": "int32"
+      }
+    },
+    "fw_error": {
+      "typecode": "c",
+      "dimensions": [
+        "nlos",
+        "onechar"
+      ],
+      "attributes": {
+        "long_name": "filter wheel error",
+        "units": "T=error or F=ok",
+        "missing_value": "?"
+      },
+      "attribute_types": {
+        "long_name": "char",
+        "units": "char",
+        "missing_value": "char"
+      }
+    },
+    "fw1_pos_error": {
+      "typecode": "c",
+      "dimensions": [
+        "nlos",
+        "onechar"
+      ],
+      "attributes": {
+        "long_name": "filter wheel 1 position error",
+        "units": "T=error or F=ok",
+        "missing_value": "?"
+      },
+      "attribute_types": {
+        "long_name": "char",
+        "units": "char",
+        "missing_value": "char"
+      }
+    },
+    "fw2_pos_error": {
+      "typecode": "c",
+      "dimensions": [
+        "nlos",
+        "onechar"
+      ],
+      "attributes": {
+        "long_name": "filter wheel 2 position error",
+        "units": "T=error or F=ok",
+        "missing_value": "?"
+      },
+      "attribute_types": {
+        "long_name": "char",
+        "units": "char",
+        "missing_value": "char"
+      }
+    },
+    "shut_position": {
+      "typecode": "c",
+      "dimensions": [
+        "nlos",
+        "onechar"
+      ],
+      "attributes": {
+        "long_name": "tele shutter position",
+        "units": "O or C",
+        "missing_value": "?"
+      },
+      "attribute_types": {
+        "long_name": "char",
+        "units": "char",
+        "missing_value": "char"
+      }
+    },
+    "los_direction": {
+      "typecode": "f",
+      "dimensions": [
+        "nlos"
+      ],
+      "attributes": {
+        "long_name": "Line-of-sight geographic azimuth, measured from north towards east",
+        "units": "deg",
+        "valid_min": 0.0,
+        "valid_max": 360.0,
+        "missing_value": -99.0
+      },
+      "attribute_types": {
+        "long_name": "char",
+        "units": "char",
+        "valid_min": "float32",
+        "valid_max": "float32",
+        "missing_value": "float32"
+      }
+    },
+    "view_vector": {
+      "typecode": "f",
+      "dimensions": [
+        "nlos",
+        "eci_len"
+      ],
+      "attributes": {
+        "long_name": "line-of-sight in eci coordinant frame",
+        "units": "unitless",
+        "valid_min": -1.0,
+        "valid_max": 1.0,
+        "missing_value": -99.0
+      },
+      "attribute_types": {
+        "long_name": "char",
+        "units": "char",
+        "valid_min": "float32",
+        "valid_max": "float32",
+        "missing_value": "float32"
+      }
+    },
+    "flight_dir": {
+      "typecode": "c",
+      "dimensions": [
+        "nlos",
+        "onechar"
+      ],
+      "attributes": {
+        "long_name": "spacecraft direction of flight",
+        "units": "F/B",
+        "missing_value": "?"
+      },
+      "attribute_types": {
+        "long_name": "char",
+        "units": "char",
+        "missing_value": "char"
+      }
+    },
+    "in_saa": {
+      "typecode": "c",
+      "dimensions": [
+        "nlos",
+        "onechar"
+      ],
+      "attributes": {
+        "long_name": "is s/c in south atlantic anomaly",
+        "units": "T/F",
+        "missing_value": "?"
+      },
+      "attribute_types": {
+        "long_name": "char",
+        "units": "char",
+        "missing_value": "char"
+      }
+    },
+    "ascending": {
+      "typecode": "c",
+      "dimensions": [
+        "nlos",
+        "onechar"
+      ],
+      "attributes": {
+        "long_name": "is latitude of s/c increasing",
+        "units": "T/F",
+        "missing_value": "?"
+      },
+      "attribute_types": {
+        "long_name": "char",
+        "units": "char",
+        "missing_value": "char"
+      }
+    },
+    "data_ok": {
+      "typecode": "c",
+      "dimensions": [
+        "nlos",
+        "onechar"
+      ],
+      "attributes": {
+        "long_name": "is this sample ok",
+        "units": "T/F",
+        "missing_value": "?"
+      },
+      "attribute_types": {
+        "long_name": "char",
+        "units": "char",
+        "missing_value": "char"
+      }
+    },
+    "temp_ccd": {
+      "typecode": "f",
+      "dimensions": [
+        "nlos"
+      ],
+      "attributes": {
+        "long_name": "ccd temperature",
+        "units": "deg C",
+        "valid_min": -120.0,
+        "valid_max": 60.0,
+        "missing_value": -999.0
+      },
+      "attribute_types": {
+        "long_name": "char",
+        "units": "char",
+        "valid_min": "float32",
+        "valid_max": "float32",
+        "missing_value": "float32"
+      }
+    },
+    "temp_preamp": {
+      "typecode": "f",
+      "dimensions": [
+        "nlos"
+      ],
+      "attributes": {
+        "long_name": "ccd preamp temperature",
+        "units": "deg C",
+        "valid_min": -120.0,
+        "valid_max": 60.0,
+        "missing_value": -999.0
+      },
+      "attribute_types": {
+        "long_name": "char",
+        "units": "char",
+        "valid_min": "float32",
+        "valid_max": "float32",
+        "missing_value": "float32"
+      }
+    },
+    "temp_window": {
+      "typecode": "f",
+      "dimensions": [
+        "nlos"
+      ],
+      "attributes": {
+        "long_name": "ccd window temperature",
+        "units": "deg C",
+        "valid_min": -120.0,
+        "valid_max": 60.0,
+        "missing_value": -999.0
+      },
+      "attribute_types": {
+        "long_name": "char",
+        "units": "char",
+        "valid_min": "float32",
+        "valid_max": "float32",
+        "missing_value": "float32"
+      }
+    },
+    "temp_fw_hsg": {
+      "typecode": "f",
+      "dimensions": [
+        "nlos"
+      ],
+      "attributes": {
+        "long_name": "filter wheel housing temp",
+        "units": "deg C",
+        "valid_min": -50.0,
+        "valid_max": 50.0,
+        "missing_value": -99.0
+      },
+      "attribute_types": {
+        "long_name": "char",
+        "units": "char",
+        "valid_min": "float32",
+        "valid_max": "float32",
+        "missing_value": "float32"
+      }
+    },
+    "temp_etl_leaf": {
+      "typecode": "f",
+      "dimensions": [
+        "nlos"
+      ],
+      "attributes": {
+        "long_name": "etalon mount leaf temperature",
+        "units": "deg C",
+        "valid_min": -50.0,
+        "valid_max": 50.0,
+        "missing_value": -99.0
+      },
+      "attribute_types": {
+        "long_name": "char",
+        "units": "char",
+        "valid_min": "float32",
+        "valid_max": "float32",
+        "missing_value": "float32"
+      }
+    },
+    "temp_etl_post": {
+      "typecode": "f",
+      "dimensions": [
+        "nlos"
+      ],
+      "attributes": {
+        "long_name": "etalon mount post temperature",
+        "units": "deg C",
+        "valid_min": -50.0,
+        "valid_max": 50.0,
+        "missing_value": -99.0
+      },
+      "attribute_types": {
+        "long_name": "char",
+        "units": "char",
+        "valid_min": "float32",
+        "valid_max": "float32",
+        "missing_value": "float32"
+      }
+    },
+    "temp_etl_rod": {
+      "typecode": "f",
+      "dimensions": [
+        "nlos"
+      ],
+      "attributes": {
+        "long_name": "etalon mount rod temperature",
+        "units": "deg C",
+        "valid_min": -50.0,
+        "valid_max": 50.0,
+        "missing_value": -99.0
+      },
+      "attribute_types": {
+        "long_name": "char",
+        "units": "char",
+        "valid_min": "float32",
+        "valid_max": "float32",
+        "missing_value": "float32"
+      }
+    },
+    "temp_base": {
+      "typecode": "f",
+      "dimensions": [
+        "nlos"
+      ],
+      "attributes": {
+        "long_name": "profiler base temperature",
+        "units": "deg C",
+        "valid_min": -50.0,
+        "valid_max": 50.0,
+        "missing_value": -99.0
+      },
+      "attribute_types": {
+        "long_name": "char",
+        "units": "char",
+        "valid_min": "float32",
+        "valid_max": "float32",
+        "missing_value": "float32"
+      }
+    },
+    "temp_barrel": {
+      "typecode": "f",
+      "dimensions": [
+        "nlos"
+      ],
+      "attributes": {
+        "long_name": "telescope mirror / barrel temperature",
+        "units": "deg C",
+        "valid_min": -50.0,
+        "valid_max": 50.0,
+        "missing_value": -99.0
+      },
+      "attribute_types": {
+        "long_name": "char",
+        "units": "char",
+        "valid_min": "float32",
+        "valid_max": "float32",
+        "missing_value": "float32"
+      }
+    },
+    "temp_pedestal": {
+      "typecode": "f",
+      "dimensions": [
+        "nlos"
+      ],
+      "attributes": {
+        "long_name": "telescope pedestal temperature",
+        "units": "deg C",
+        "valid_min": -50.0,
+        "valid_max": 50.0,
+        "missing_value": -99.0
+      },
+      "attribute_types": {
+        "long_name": "char",
+        "units": "char",
+        "valid_min": "float32",
+        "valid_max": "float32",
+        "missing_value": "float32"
+      }
+    },
+    "temp_pwr_sup": {
+      "typecode": "f",
+      "dimensions": [
+        "nlos"
+      ],
+      "attributes": {
+        "long_name": "instrument power supply temperature",
+        "units": "deg C",
+        "valid_min": -50.0,
+        "valid_max": 50.0,
+        "missing_value": -99.0
+      },
+      "attribute_types": {
+        "long_name": "char",
+        "units": "char",
+        "valid_min": "float32",
+        "valid_max": "float32",
+        "missing_value": "float32"
+      }
+    },
+    "temp_processor": {
+      "typecode": "f",
+      "dimensions": [
+        "nlos"
+      ],
+      "attributes": {
+        "long_name": "flight computer temperature",
+        "units": "deg C",
+        "valid_min": -50.0,
+        "valid_max": 50.0,
+        "missing_value": -99.0
+      },
+      "attribute_types": {
+        "long_name": "char",
+        "units": "char",
+        "valid_min": "float32",
+        "valid_max": "float32",
+        "missing_value": "float32"
+      }
+    },
+    "temp_1553": {
+      "typecode": "f",
+      "dimensions": [
+        "nlos"
+      ],
+      "attributes": {
+        "long_name": "Communications (1553) interface temperature",
+        "units": "deg C",
+        "valid_min": -50.0,
+        "valid_max": 50.0,
+        "missing_value": -99.0
+      },
+      "attribute_types": {
+        "long_name": "char",
+        "units": "char",
+        "valid_min": "float32",
+        "valid_max": "float32",
+        "missing_value": "float32"
+      }
+    },
+    "p_status": {
+      "typecode": "i",
+      "dimensions": [
+        "nlos"
+      ],
+      "attributes": {
+        "long_name": "processing status value; 0=ok",
+        "units": "unitless",
+        "missing_value": -99
+      },
+      "attribute_types": {
+        "long_name": "char",
+        "units": "char",
+        "missing_value": "int32"
+      }
+    },
+    "cr_contam": {
+      "typecode": "h",
+      "dimensions": [
+        "nlos",
+        "shorts_per_spectrum"
+      ],
+      "attributes": {
+        "long_name": "bitmap, is bin contamin by cosmic rays",
+        "units": "unitless, 0=ok",
+        "missing_value": 0
+      },
+      "attribute_types": {
+        "long_name": "char",
+        "units": "char",
+        "missing_value": "int16"
+      }
+    },
+    "sat_flag": {
+      "typecode": "h",
+      "dimensions": [
+        "nlos",
+        "shorts_per_spectrum"
+      ],
+      "attributes": {
+        "long_name": "bitmap, is bin near saturation level",
+        "units": "unitless, 0=ok",
+        "missing_value": 0
+      },
+      "attribute_types": {
+        "long_name": "char",
+        "units": "char",
+        "missing_value": "int16"
+      }
+    },
+    "spec_index": {
+      "typecode": "i",
+      "dimensions": [
+        "nlos"
+      ],
+      "attributes": {
+        "long_name": "Index in the spectra and spectra variance variables containing the spectral data associated with this line of sight record",
+        "units": "unitless",
+        "valid_min": 0,
+        "missing_value": -1
+      },
+      "attribute_types": {
+        "long_name": "char",
+        "units": "char",
+        "valid_min": "int32",
+        "missing_value": "int32"
+      }
+    },
+    "ave_dark": {
+      "typecode": "f",
+      "dimensions": [
+        "nlos"
+      ],
+      "attributes": {
+        "long_name": "Average dark counts level",
+        "units": "counts",
+        "valid_min": -4096.0,
+        "valid_max": 4096.0,
+        "missing_value": -9999.0
+      },
+      "attribute_types": {
+        "long_name": "char",
+        "units": "char",
+        "valid_min": "float32",
+        "valid_max": "float32",
+        "missing_value": "float32"
+      }
+    },
+    "var_dark": {
+      "typecode": "f",
+      "dimensions": [
+        "nlos"
+      ],
+      "attributes": {
+        "long_name": "Variance of dark counts",
+        "units": "counts**2",
+        "valid_min": 0.0,
+        "valid_max": 16000000.0,
+        "missing_value": -100000000.0
+      },
+      "attribute_types": {
+        "long_name": "char",
+        "units": "char",
+        "valid_min": "float32",
+        "valid_max": "float32",
+        "missing_value": "float32"
+      }
+    },
+    "ave_rad": {
+      "typecode": "f",
+      "dimensions": [
+        "nlos"
+      ],
+      "attributes": {
+        "long_name": "Average radiation background",
+        "units": "counts",
+        "valid_min": -4096.0,
+        "valid_max": 4096.0,
+        "missing_value": -9999.0
+      },
+      "attribute_types": {
+        "long_name": "char",
+        "units": "char",
+        "valid_min": "float32",
+        "valid_max": "float32",
+        "missing_value": "float32"
+      }
+    },
+    "var_rad": {
+      "typecode": "f",
+      "dimensions": [
+        "nlos"
+      ],
+      "attributes": {
+        "long_name": "Variance of the ave. radiation background",
+        "units": "counts**2",
+        "valid_min": 0.0,
+        "valid_max": 16000000.0,
+        "missing_value": -100000000.0
+      },
+      "attribute_types": {
+        "long_name": "char",
+        "units": "char",
+        "valid_min": "float32",
+        "valid_max": "float32",
+        "missing_value": "float32"
+      }
+    },
+    "b": {
+      "typecode": "f",
+      "dimensions": [
+        "nlos"
+      ],
+      "attributes": {
+        "long_name": "line of sight brightness",
+        "units": "Rayleighs",
+        "valid_min": 0.0,
+        "valid_max": 10000000.0,
+        "missing_value": -99.0
+      },
+      "attribute_types": {
+        "long_name": "char",
+        "units": "char",
+        "valid_min": "float32",
+        "valid_max": "float32",
+        "missing_value": "float32"
+      }
+    },
+    "var_b": {
+      "typecode": "f",
+      "dimensions": [
+        "nlos"
+      ],
+      "attributes": {
+        "long_name": "variance in the line of sight brightness",
+        "units": "Rayleighs**2",
+        "valid_min": 0.0,
+        "valid_max": 100000000376832.0,
+        "missing_value": -99.0
+      },
+      "attribute_types": {
+        "long_name": "char",
+        "units": "char",
+        "valid_min": "float32",
+        "valid_max": "float32",
+        "missing_value": "float32"
+      }
+    },
+    "s": {
+      "typecode": "f",
+      "dimensions": [
+        "nlos"
+      ],
+      "attributes": {
+        "long_name": "line of sight wind speed",
+        "units": "m/s",
+        "valid_min": -2000.0,
+        "valid_max": 2000.0,
+        "missing_value": -9999.0
+      },
+      "attribute_types": {
+        "long_name": "char",
+        "units": "char",
+        "valid_min": "float32",
+        "valid_max": "float32",
+        "missing_value": "float32"
+      }
+    },
+    "var_s": {
+      "typecode": "f",
+      "dimensions": [
+        "nlos"
+      ],
+      "attributes": {
+        "long_name": "variance in the line of sight wind speed",
+        "units": "m**2/s**2",
+        "valid_min": 0.0,
+        "valid_max": 1000000.0,
+        "missing_value": -9999999.0
+      },
+      "attribute_types": {
+        "long_name": "char",
+        "units": "char",
+        "valid_min": "float32",
+        "valid_max": "float32",
+        "missing_value": "float32"
+      }
+    },
+    "t_doppler": {
+      "typecode": "f",
+      "dimensions": [
+        "nlos"
+      ],
+      "attributes": {
+        "long_name": "LOS doppler width temp",
+        "units": "K",
+        "valid_min": 0.0,
+        "valid_max": 2000.0,
+        "missing_value": -9999.0
+      },
+      "attribute_types": {
+        "long_name": "char",
+        "units": "char",
+        "valid_min": "float32",
+        "valid_max": "float32",
+        "missing_value": "float32"
+      }
+    },
+    "var_t_doppler": {
+      "typecode": "f",
+      "dimensions": [
+        "nlos"
+      ],
+      "attributes": {
+        "long_name": "variance in the LOS doppler width temp",
+        "units": "K**2",
+        "valid_min": 0.0,
+        "valid_max": 1000000.0,
+        "missing_value": -9999999.0
+      },
+      "attribute_types": {
+        "long_name": "char",
+        "units": "char",
+        "valid_min": "float32",
+        "valid_max": "float32",
+        "missing_value": "float32"
+      }
+    },
+    "t_rot": {
+      "typecode": "f",
+      "dimensions": [
+        "nlos"
+      ],
+      "attributes": {
+        "long_name": "rotational temperature for the 02 bands",
+        "units": "K",
+        "valid_min": 0.0,
+        "valid_max": 2000.0,
+        "missing_value": -9999.0
+      },
+      "attribute_types": {
+        "long_name": "char",
+        "units": "char",
+        "valid_min": "float32",
+        "valid_max": "float32",
+        "missing_value": "float32"
+      }
+    },
+    "var_t_rot": {
+      "typecode": "f",
+      "dimensions": [
+        "nlos"
+      ],
+      "attributes": {
+        "long_name": "variance in the rotational temperature for the 02 bands",
+        "units": "K**2",
+        "valid_min": 0.0,
+        "valid_max": 1000000.0,
+        "missing_value": -9999999.0
+      },
+      "attribute_types": {
+        "long_name": "char",
+        "units": "char",
+        "valid_min": "float32",
+        "valid_max": "float32",
+        "missing_value": "float32"
+      }
+    },
+    "back": {
+      "typecode": "f",
+      "dimensions": [
+        "nlos"
+      ],
+      "attributes": {
+        "long_name": "line of sight background",
+        "units": "R/cm-1",
+        "valid_min": 0.0,
+        "valid_max": 10000000.0,
+        "missing_value": -100000000.0
+      },
+      "attribute_types": {
+        "long_name": "char",
+        "units": "char",
+        "valid_min": "float32",
+        "valid_max": "float32",
+        "missing_value": "float32"
+      }
+    },
+    "var_back": {
+      "typecode": "f",
+      "dimensions": [
+        "nlos"
+      ],
+      "attributes": {
+        "long_name": "variance in the LOS background",
+        "units": "(R/cm-1)**2",
+        "valid_min": 0.0,
+        "valid_max": 100000000376832.0,
+        "missing_value": -999999986991104.0
+      },
+      "attribute_types": {
+        "long_name": "char",
+        "units": "char",
+        "valid_min": "float32",
+        "valid_max": "float32",
+        "missing_value": "float32"
+      }
+    },
+    "earth_rot": {
+      "typecode": "f",
+      "dimensions": [
+        "nlos"
+      ],
+      "attributes": {
+        "long_name": "earth rotation correction at each level",
+        "units": "m/s",
+        "valid_min": -1000.0,
+        "valid_max": 1000.0,
+        "missing_value": -9999.0
+      },
+      "attribute_types": {
+        "long_name": "char",
+        "units": "char",
+        "valid_min": "float32",
+        "valid_max": "float32",
+        "missing_value": "float32"
+      }
+    },
+    "var_earth_rot": {
+      "typecode": "f",
+      "dimensions": [
+        "nlos"
+      ],
+      "attributes": {
+        "long_name": "earth rotation correction variance at each level",
+        "units": "m**2/s**2",
+        "valid_min": 0.0,
+        "valid_max": 1000000.0,
+        "missing_value": -9999999.0
+      },
+      "attribute_types": {
+        "long_name": "char",
+        "units": "char",
+        "valid_min": "float32",
+        "valid_max": "float32",
+        "missing_value": "float32"
+      }
+    },
+    "temp_drift": {
+      "typecode": "f",
+      "dimensions": [
+        "nlos"
+      ],
+      "attributes": {
+        "long_name": "thermal drift correction at each level",
+        "units": "m/s",
+        "valid_min": -1000.0,
+        "valid_max": 1000.0,
+        "missing_value": -9999.0
+      },
+      "attribute_types": {
+        "long_name": "char",
+        "units": "char",
+        "valid_min": "float32",
+        "valid_max": "float32",
+        "missing_value": "float32"
+      }
+    },
+    "var_temp_drift": {
+      "typecode": "f",
+      "dimensions": [
+        "nlos"
+      ],
+      "attributes": {
+        "long_name": "thermal drift correction variance at each level",
+        "units": "m**2/s**2",
+        "valid_min": 0.0,
+        "valid_max": 1000000.0,
+        "missing_value": -9999999.0
+      },
+      "attribute_types": {
+        "long_name": "char",
+        "units": "char",
+        "valid_min": "float32",
+        "valid_max": "float32",
+        "missing_value": "float32"
+      }
+    },
+    "chi_square": {
+      "typecode": "f",
+      "dimensions": [
+        "nlos"
+      ],
+      "attributes": {
+        "long_name": "estimated chi**2 for the fit",
+        "units": "unitless",
+        "valid_min": 0.0,
+        "valid_max": 1000000.0,
+        "missing_value": -1.0
+      },
+      "attribute_types": {
+        "long_name": "char",
+        "units": "char",
+        "valid_min": "float32",
+        "valid_max": "float32",
+        "missing_value": "float32"
+      }
+    },
+    "fit_niters": {
+      "typecode": "h",
+      "dimensions": [
+        "nlos"
+      ],
+      "attributes": {
+        "long_name": "number of iterations for the spectral fit",
+        "units": "unitless",
+        "valid_min": 1,
+        "valid_max": 30,
+        "missing_value": -1
+      },
+      "attribute_types": {
+        "long_name": "char",
+        "units": "char",
+        "valid_min": "int16",
+        "valid_max": "int16",
+        "missing_value": "int16"
+      }
+    },
+    "zero_wind": {
+      "typecode": "f",
+      "dimensions": [
+        "nlos"
+      ],
+      "attributes": {
+        "long_name": "estimated zero wind",
+        "units": "m/s",
+        "valid_min": -5000.0,
+        "valid_max": 5000.0,
+        "missing_value": -9999.0
+      },
+      "attribute_types": {
+        "long_name": "char",
+        "units": "char",
+        "valid_min": "float32",
+        "valid_max": "float32",
+        "missing_value": "float32"
+      }
+    },
+    "snr": {
+      "typecode": "f",
+      "dimensions": [
+        "nlos"
+      ],
+      "attributes": {
+        "long_name": "signal-to-noise ratio of current spectra",
+        "units": "unitless",
+        "valid_min": 0.0,
+        "missing_value": -1.0
+      },
+      "attribute_types": {
+        "long_name": "char",
+        "units": "char",
+        "valid_min": "float32",
+        "missing_value": "float32"
+      }
+    },
+    "spec405": {
+      "typecode": "f",
+      "dimensions": [
+        "nrecs_size",
+        "spec405_dim"
+      ],
+      "attributes": {
+        "long_name": "Observed spectra for the calibration field",
+        "units": "R/cm-1",
+        "valid_min": 0.0,
+        "valid_max": 2000000.0,
+        "missing_value": -99999.0
+      },
+      "attribute_types": {
+        "long_name": "char",
+        "units": "char",
+        "valid_min": "float32",
+        "valid_max": "float32",
+        "missing_value": "float32"
+      }
+    },
+    "spec045": {
+      "typecode": "f",
+      "dimensions": [
+        "nrecs_size",
+        "spec045_dim"
+      ],
+      "attributes": {
+        "long_name": "Observed spectra for telescope 1",
+        "units": "R/cm-1",
+        "valid_min": 0.0,
+        "valid_max": 2000000.0,
+        "missing_value": -99999.0
+      },
+      "attribute_types": {
+        "long_name": "char",
+        "units": "char",
+        "valid_min": "float32",
+        "valid_max": "float32",
+        "missing_value": "float32"
+      }
+    },
+    "spec135": {
+      "typecode": "f",
+      "dimensions": [
+        "nrecs_size",
+        "spec135_dim"
+      ],
+      "attributes": {
+        "long_name": "Observed spectra for telescope 2",
+        "units": "R/cm-1",
+        "valid_min": 0.0,
+        "valid_max": 2000000.0,
+        "missing_value": -99999.0
+      },
+      "attribute_types": {
+        "long_name": "char",
+        "units": "char",
+        "valid_min": "float32",
+        "valid_max": "float32",
+        "missing_value": "float32"
+      }
+    },
+    "spec225": {
+      "typecode": "f",
+      "dimensions": [
+        "nrecs_size",
+        "spec225_dim"
+      ],
+      "attributes": {
+        "long_name": "Observed spectra for telescope 3",
+        "units": "R/cm-1",
+        "valid_min": 0.0,
+        "valid_max": 2000000.0,
+        "missing_value": -99999.0
+      },
+      "attribute_types": {
+        "long_name": "char",
+        "units": "char",
+        "valid_min": "float32",
+        "valid_max": "float32",
+        "missing_value": "float32"
+      }
+    },
+    "spec315": {
+      "typecode": "f",
+      "dimensions": [
+        "nrecs_size",
+        "spec315_dim"
+      ],
+      "attributes": {
+        "long_name": "Observed spectra for telescope 4",
+        "units": "R/cm-1",
+        "valid_min": 0.0,
+        "valid_max": 2000000.0,
+        "missing_value": -99999.0
+      },
+      "attribute_types": {
+        "long_name": "char",
+        "units": "char",
+        "valid_min": "float32",
+        "valid_max": "float32",
+        "missing_value": "float32"
+      }
+    },
+    "rawspec405": {
+      "typecode": "h",
+      "dimensions": [
+        "nrecs_size",
+        "spec405_dim"
+      ],
+      "attributes": {
+        "long_name": "Observed RAW spectra for the calibration field",
+        "units": "counts",
+        "valid_min": 0,
+        "valid_max": 4096,
+        "missing_value": -9999
+      },
+      "attribute_types": {
+        "long_name": "char",
+        "units": "char",
+        "valid_min": "int16",
+        "valid_max": "int16",
+        "missing_value": "int16"
+      }
+    },
+    "rawspec045": {
+      "typecode": "h",
+      "dimensions": [
+        "nrecs_size",
+        "spec045_dim"
+      ],
+      "attributes": {
+        "long_name": "Observed RAW spectra for telescope 1",
+        "units": "counts",
+        "valid_min": 0,
+        "valid_max": 4096,
+        "missing_value": -9999
+      },
+      "attribute_types": {
+        "long_name": "char",
+        "units": "char",
+        "valid_min": "int16",
+        "valid_max": "int16",
+        "missing_value": "int16"
+      }
+    },
+    "rawspec135": {
+      "typecode": "h",
+      "dimensions": [
+        "nrecs_size",
+        "spec135_dim"
+      ],
+      "attributes": {
+        "long_name": "Observed RAW spectra for telescope 2",
+        "units": "counts",
+        "valid_min": 0,
+        "valid_max": 4096,
+        "missing_value": -9999
+      },
+      "attribute_types": {
+        "long_name": "char",
+        "units": "char",
+        "valid_min": "int16",
+        "valid_max": "int16",
+        "missing_value": "int16"
+      }
+    },
+    "rawspec225": {
+      "typecode": "h",
+      "dimensions": [
+        "nrecs_size",
+        "spec225_dim"
+      ],
+      "attributes": {
+        "long_name": "Observed RAW spectra for telescope 3",
+        "units": "counts",
+        "valid_min": 0,
+        "valid_max": 4096,
+        "missing_value": -9999
+      },
+      "attribute_types": {
+        "long_name": "char",
+        "units": "char",
+        "valid_min": "int16",
+        "valid_max": "int16",
+        "missing_value": "int16"
+      }
+    },
+    "rawspec315": {
+      "typecode": "h",
+      "dimensions": [
+        "nrecs_size",
+        "spec315_dim"
+      ],
+      "attributes": {
+        "long_name": "Observed RAW spectra for telescope 4",
+        "units": "counts",
+        "valid_min": 0,
+        "valid_max": 4096,
+        "missing_value": -9999
+      },
+      "attribute_types": {
+        "long_name": "char",
+        "units": "char",
+        "valid_min": "int16",
+        "valid_max": "int16",
+        "missing_value": "int16"
+      }
+    },
+    "vspec405": {
+      "typecode": "f",
+      "dimensions": [
+        "nrecs_size",
+        "spec405_dim"
+      ],
+      "attributes": {
+        "long_name": "Estimated spectra variance for the calibration field",
+        "units": "(R/cm-1)**2",
+        "valid_min": 0.0,
+        "valid_max": 999999995904.0,
+        "missing_value": -9000000159744.0
+      },
+      "attribute_types": {
+        "long_name": "char",
+        "units": "char",
+        "valid_min": "float32",
+        "valid_max": "float32",
+        "missing_value": "float32"
+      }
+    },
+    "vspec045": {
+      "typecode": "f",
+      "dimensions": [
+        "nrecs_size",
+        "spec045_dim"
+      ],
+      "attributes": {
+        "long_name": "Estimated spectra variance for telescope 1",
+        "units": "(R/cm-1)**2",
+        "valid_min": 0.0,
+        "valid_max": 999999995904.0,
+        "missing_value": -9000000159744.0
+      },
+      "attribute_types": {
+        "long_name": "char",
+        "units": "char",
+        "valid_min": "float32",
+        "valid_max": "float32",
+        "missing_value": "float32"
+      }
+    },
+    "vspec135": {
+      "typecode": "f",
+      "dimensions": [
+        "nrecs_size",
+        "spec135_dim"
+      ],
+      "attributes": {
+        "long_name": "Estimated spectra variance for telescope 2",
+        "units": "(R/cm-1)**2",
+        "valid_min": 0.0,
+        "valid_max": 999999995904.0,
+        "missing_value": -9000000159744.0
+      },
+      "attribute_types": {
+        "long_name": "char",
+        "units": "char",
+        "valid_min": "float32",
+        "valid_max": "float32",
+        "missing_value": "float32"
+      }
+    },
+    "vspec225": {
+      "typecode": "f",
+      "dimensions": [
+        "nrecs_size",
+        "spec225_dim"
+      ],
+      "attributes": {
+        "long_name": "Estimated spectra variance for telescope 3",
+        "units": "(R/cm-1)**2",
+        "valid_min": 0.0,
+        "valid_max": 999999995904.0,
+        "missing_value": -9000000159744.0
+      },
+      "attribute_types": {
+        "long_name": "char",
+        "units": "char",
+        "valid_min": "float32",
+        "valid_max": "float32",
+        "missing_value": "float32"
+      }
+    },
+    "vspec315": {
+      "typecode": "f",
+      "dimensions": [
+        "nrecs_size",
+        "spec315_dim"
+      ],
+      "attributes": {
+        "long_name": "Estimated spectra variance for telescope 4",
+        "units": "(R/cm-1)**2",
+        "valid_min": 0.0,
+        "valid_max": 999999995904.0,
+        "missing_value": -9000000159744.0
+      },
+      "attribute_types": {
+        "long_name": "char",
+        "units": "char",
+        "valid_min": "float32",
+        "valid_max": "float32",
+        "missing_value": "float32"
+      }
+    },
+    "zero_corr": {
+      "typecode": "f",
+      "dimensions": [
+        "nlos"
+      ],
+      "attributes": {
+        "long_name": "correction to the zero_wind from regression",
+        "units": "m/s",
+        "missing_value": -99999.0
+      },
+      "attribute_types": {
+        "long_name": "char",
+        "units": "char",
+        "missing_value": "float32"
+      }
+    }
+  },
+  "global_attributes": {
+    "title": {
+      "type": "char",
+      "policy": "static",
+      "value": "Ancillary data and Line of Sight values",
+      "shape": []
+    },
+    "data_product_type": {
+      "type": "char",
+      "policy": "static",
+      "value": "ROUTINE, LEVEL1B",
+      "shape": []
+    },
+    "mission": {
+      "type": "char",
+      "policy": "static",
+      "value": "TIMED",
+      "shape": []
+    },
+    "source": {
+      "type": "char",
+      "policy": "producer",
+      "value": null,
+      "shape": []
+    },
+    "data_product_version": {
+      "type": "char",
+      "policy": "producer",
+      "value": null,
+      "shape": []
+    },
+    "product_format_version": {
+      "type": "char",
+      "policy": "static",
+      "value": "5.0",
+      "shape": []
+    },
+    "software_name": {
+      "type": "char",
+      "policy": "producer",
+      "value": null,
+      "shape": []
+    },
+    "software_version": {
+      "type": "char",
+      "policy": "producer",
+      "value": null,
+      "shape": []
+    },
+    "calibration_version": {
+      "type": "char",
+      "policy": "static",
+      "value": "check cpf_filename",
+      "shape": []
+    },
+    "filename": {
+      "type": "char",
+      "policy": "producer",
+      "value": null,
+      "shape": []
+    },
+    "input_file": {
+      "type": "char",
+      "policy": "producer",
+      "value": null,
+      "shape": []
+    },
+    "cpf_filename": {
+      "type": "char",
+      "policy": "producer",
+      "value": null,
+      "shape": []
+    },
+    "pvat_filename": {
+      "type": "char",
+      "policy": "producer",
+      "value": null,
+      "shape": []
+    },
+    "date_created": {
+      "type": "char",
+      "policy": "producer",
+      "value": null,
+      "shape": []
+    },
+    "magnetic_latitude_model": {
+      "type": "char",
+      "policy": "producer",
+      "value": null,
+      "shape": []
+    },
+    "solar_beta_angle": {
+      "type": "float32",
+      "policy": "producer",
+      "value": null,
+      "shape": []
+    },
+    "att_s_var": {
+      "type": "float32",
+      "policy": "producer",
+      "value": null,
+      "shape": []
+    },
+    "att_h_var": {
+      "type": "float32",
+      "policy": "producer",
+      "value": null,
+      "shape": []
+    },
+    "background_file": {
+      "type": "char",
+      "policy": "producer",
+      "value": null,
+      "shape": []
+    },
+    "fit_variables": {
+      "type": "char",
+      "policy": "producer",
+      "value": null,
+      "shape": []
+    },
+    "os_type": {
+      "type": "char",
+      "policy": "producer",
+      "value": null,
+      "shape": []
+    },
+    "hostname": {
+      "type": "char",
+      "policy": "producer",
+      "value": null,
+      "shape": []
+    },
+    "max_wind_value": {
+      "type": "float32",
+      "policy": "producer",
+      "value": null,
+      "shape": [
+        14
+      ]
+    },
+    "xtk_fw03": {
+      "type": "char",
+      "policy": "producer",
+      "value": null,
+      "shape": []
+    },
+    "xtk_fw04": {
+      "type": "char",
+      "policy": "producer",
+      "value": null,
+      "shape": []
+    },
+    "xtk_fw05": {
+      "type": "char",
+      "policy": "producer",
+      "value": null,
+      "shape": []
+    },
+    "xtk_fw06": {
+      "type": "char",
+      "policy": "producer",
+      "value": null,
+      "shape": []
+    },
+    "inclination": {
+      "type": "float32",
+      "policy": "producer",
+      "value": null,
+      "shape": []
+    },
+    "rightAsc_ANode": {
+      "type": "float32",
+      "policy": "producer",
+      "value": null,
+      "shape": []
+    }
+  }
+}

@@ -1,0 +1,61 @@
+.name        epetEQwave
+.id          12004
+.description "EPET: 50 equal wavelength bins (pixels 134, 300) gain level 4"
+.approved
+;.ccd_h_dump_2  555
+;
+; created by eqWaveBT
+; creation time: 07-Apr-1999 19:13:26
+;
+  0 133 1 discard
+134 139 4 read
+140 144 4 read
+145 149 4 read
+150 154 4 read
+155 159 4 read
+160 163 4 read
+164 167 4 read
+168 172 4 read
+173 176 4 read
+177 180 4 read
+181 184 4 read
+185 188 4 read
+189 192 4 read
+193 195 4 read
+196 199 4 read
+200 203 4 read
+204 206 4 read
+207 210 4 read
+211 213 4 read
+214 216 4 read
+217 220 4 read
+221 223 4 read
+224 226 4 read
+227 229 4 read
+230 232 4 read
+233 235 4 read
+236 238 4 read
+239 241 4 read
+242 244 4 read
+245 247 4 read
+248 250 4 read
+251 253 4 read
+254 256 4 read
+257 259 4 read
+260 262 4 read
+263 264 4 read
+265 267 4 read
+268 270 4 read
+271 272 4 read
+273 275 4 read
+276 278 4 read
+279 280 4 read
+281 283 4 read
+284 285 4 read
+286 288 4 read
+289 290 4 read
+291 293 4 read
+294 295 4 read
+296 298 4 read
+299 300 4 read
+300 586 4 discard

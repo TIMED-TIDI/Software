@@ -1,0 +1,8 @@
+{
+  "version": "0.0.0.dev1",
+  "parent": "2026.11.17.3",
+  "restart_default": "source_all_real4",
+  "zero_correction_default": "source_ols",
+  "f03_f04_first_step_safeguard": true,
+  "baseline": "May 2026 processing candidate"
+}
