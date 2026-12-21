@@ -1,0 +1,62 @@
+.name        epetEQwave3
+.id          12003
+.description "EPET: 50 equal wavelength bins (pixels 134, 300) gain level 3"
+.approved
+;.ccd_h_dump_2  555
+;
+; created by eqWaveBT
+; initial pixel:   134
+; final pixel:     300
+; number of bins:   50
+; creation time: 19-May-1999 15:29:52
+;
+  2 3 read
+  3 3 read
+  2 3 read
+  3 3 read
+  2 3 read
+  3 3 read
+  2 3 read
+  3 3 read
+  2 3 read
+  3 3 read
+  3 3 read
+  2 3 read
+  3 3 read
+  3 3 read
+  2 3 read
+  3 3 read
+  3 3 read
+  3 3 read
+  3 3 read
+  3 3 read
+  3 3 read
+  3 3 read
+  3 3 read
+  3 3 read
+  3 3 read
+  3 3 read
+  3 3 read
+  3 3 read
+  3 3 read
+  4 3 read
+  3 3 read
+  3 3 read
+  4 3 read
+  3 3 read
+  4 3 read
+  4 3 read
+  3 3 read
+  4 3 read
+  4 3 read
+  4 3 read
+  4 3 read
+  4 3 read
+  5 3 read
+  4 3 read
+  4 3 read
+  5 3 read
+  5 3 read
+  5 3 read
+  5 3 read
+  6 3 read 
